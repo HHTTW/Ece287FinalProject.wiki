@@ -1,4 +1,4 @@
-## Idea
+**Idea**
 
      Our idea for the project was to design a simple arcade game and implement it on the Altera DE2-115 board.  We were looking at the idea of Pong that had been used before, but decided that we would like to implement a game that had not been done before.
 
