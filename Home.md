@@ -18,11 +18,7 @@
 
 **Sections to Focus On**
 * Sectioning off the main game in order to begin working on separate parts
-* While developing we decided to change the control buttons 
-* Button “B” – Start game & Pause game
-* Button “M” –Reset game
-* Buttons “W,A,S,D” – Player 1 Movement keys
-* Buttons “I,K,J,L” – Player 2 Movement keys
+
 * We will test the game and improve that to obtain a smoother operate experience. 
 
 Time: Monday & Tuesday from 10:00am to 2:00pm
@@ -56,3 +52,10 @@ Time: Monday & Tuesday from 10:00am to 2:00pm
 **Labor:**
 * At this point our plan is to split up the interfacing issues and work on coming up with solutions.
 * We will then decide how we want to split up the work on the actual game itself.
+
+**Changes:**
+* While developing we decided to change the control buttons 
+* Button “B” – Start game & Pause game
+* Button “M” –Reset game
+* Buttons “W,A,S,D” – Player 1 Movement keys
+* Buttons “I,K,J,L” – Player 2 Movement keys
