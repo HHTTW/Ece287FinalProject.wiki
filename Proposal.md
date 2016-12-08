@@ -1,4 +1,3 @@
-# Project Proposal
 
 ## Jonathon Davis, Hongting Wang
 
