@@ -28,7 +28,9 @@
 Time: Monday & Tuesday from 10:00am to 2:00pm
 
 **Week 1:** work on writing codes
+
 **Week 2:** draw the block diagram of system
+
 **Week 3:** test the game and finish the report of the project
 
 **Idea:**
@@ -44,9 +46,9 @@ Time: Monday & Tuesday from 10:00am to 2:00pm
 * After solving that issue we will need to solve a similar issue with interfacing of the fpga and a keyboard in order to control the football characters.
 
 * After these initial problems have been taken care of we will need to figure out a way to solve the actual problems within the game, such as 
-1. Showing that one character is in control of the ball
-1. Knowing when the offensive character is touched by the defensive character
-1. Knowing when the offensive character reaches the edge of the screen (or window)
+        1. Showing that one character is in control of the ball
+        1. Knowing when the offensive character is touched by the defensive character
+        1. Knowing when the offensive character reaches the edge of the screen (or window)
 
 **Labor:**
 * At this point our plan is to split up the interfacing issues and work on coming up with solutions.
