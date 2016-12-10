@@ -12,7 +12,7 @@
 
 **Implementing**  
        We chose to use the keyboard to control the player's movements. We decided to have each player have 4 control buttons that would each move the player slightly in that direction.  For the left player those keys on the keyboard are W,A,S,D. And for the right player those keys are I,J,K,L.  We also realized that other control inputs would be helpful so we made B the key that begins and pauses the game, as well as M being the key that restarts the game.
-* To see a YouTube video of us testing all of the controls and aspects of the game click [here].
+* To see a YouTube video of us testing all of the controls and aspects of the game click [here]().
 
 **Known Issues**  
         The games as it is now does not have a final score that the players are trying to achieve.  We do not think this is a large issue because the players can agree on a score to achieve before the game begins. The keys used to input the movement commands cannot be held down by both players at the same time. If one player is inputting but the other is not then holding down a movement key will continuously move the player in that direction, but when a second input key is pressed by either player the original movement will stop. For the purpose of determining out of bounds the game will only reset and change possession when the circular symbol indicating the ball moves onto the white boundary lines. If the player with the ball moves out of bounds but the ball does not the possession will continue.  
