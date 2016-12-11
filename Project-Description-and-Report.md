@@ -25,6 +25,9 @@
          The ps2 keyboard will scan the keys until it registers that a key has been pressed.  Once this happens the keyboard will send a "make code" this is the signal showing that a key has been pressed.  If the key is held the keyboard will continue to send the make code until it receives another input or the key is released.  When the key is released the keyboard will send the break code indicating that the key has been released.  The input for the actual key that is being pressed is an 8 bit signal that in our module is 8 bits in the middle of data_buffer.  This signal is then assigned to data_reg and then assigned to result when the module is ready to output the signal.  The result is then assigned to dataout.  
   
 **Control Module**  
-         In our control module we use a case statement to check the inputs from the ps2 module.  We then use if statements to check for players scoring, tackling, or running out of bounds.  When any of these happen we have to reset the x and y for both players (rX1,rY1, and rX2, rY2.)  In the case of scoring we also have to change the score of the scoring player. In all of these cases we also have to change the possession of the ball (rControl1.) 
+         In our control module we use a case statement to check the inputs from the ps2 module.  We then use if statements to check for players scoring, tackling, or running out of bounds.  When any of these happen we have to reset the x and y for both players (rX1,rY1, and rX2, rY2.)  In the case of scoring we also have to change the score of the scoring player. In all of these cases we also have to change the possession of the ball (rControl1.)  
+  
+**Conclusion**  
+        If we were to continue developing this game I would say that the first two improvements that I would look to make would be to enable the input keys to held down by both players, and to begin to improve the graphical output.  I think that this would improve the enjoyment of the game considerably.  Once these issues were completed we could start making little improvements such as out of bounds registering on the player and not the ball(as it is in real football.)   
 
 
