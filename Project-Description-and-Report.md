@@ -1,4 +1,4 @@
-**Idea**  
+![](http://inkubator-teknologi.com/wp-content/uploads/2012/04/Pin-PS2-Keyboard.jpg)**Idea**  
     Our idea for the project was to design a simple arcade game and implement it on the Altera DE2-115 board. We were looking at the idea of Pong that had been used before, but decided that we would like to implement a game that had not been done before. 
  
 **About the Game**  
