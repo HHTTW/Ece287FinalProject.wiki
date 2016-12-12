@@ -19,7 +19,7 @@
   ![](file:///Users/hongtingwang/Desktop/IMG_5524.JPG)
 **Creating the Game**    
          The first issues we decided to work on for our project was how to receive inputs from the keyboard, and how to output the results from our game to the monitor.  Neither of us were sure how to do this at the beginning, so we decided that we would focus our attention on these two items before we worked on developing the actual game. Once this was finished we would be able to create the game and run it almost immediately.  
-
+![](https://postimg.org/image/h0o159xfh/)
 **Ps2 Module**  
 ![](http://inkubator-teknologi.com/wp-content/uploads/2012/04/Pin-PS2-Keyboard.jpg)  
          The ps2 keyboard will scan the keys until it registers that a key has been pressed.  Once this happens the keyboard will send a "make code" this is the signal showing that a key has been pressed.  The "en" signal will be checked in the module, when that signal is on a count will begin, this is the count for the data received from the keyboard.  If the key is held the keyboard will continue to send the make code until it receives another input or the key is released.  When the key is released the keyboard will send the break code indicating that the key has been released.  The input for the actual key that is being pressed is an 8 bit signal that in our module is 8 bits in the middle of data_buffer.  This signal is then assigned to data_reg and then assigned to result when the module is ready to output the signal.  The result is then assigned to dataout.  
