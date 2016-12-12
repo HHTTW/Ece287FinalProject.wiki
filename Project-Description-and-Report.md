@@ -16,7 +16,7 @@
 
 **Known Issues**  
         The games as it is now does not have a final score that the players are trying to achieve.  We do not think this is a large issue because the players can agree on a score to achieve before the game begins. The keys used to input the movement commands cannot be held down by both players at the same time. If one player is inputting but the other is not then holding down a movement key will continuously move the player in that direction, but when a second input key is pressed by either player the original movement will stop. For the purpose of determining out of bounds the game will only reset and change possession when the circular symbol indicating the ball moves onto the white boundary lines. If the player with the ball moves out of bounds but the ball does not the possession will continue.  
-  
+  ![](file:///Users/hongtingwang/Desktop/IMG_5524.JPG)
 **Creating the Game**    
          The first issues we decided to work on for our project was how to receive inputs from the keyboard, and how to output the results from our game to the monitor.  Neither of us were sure how to do this at the beginning, so we decided that we would focus our attention on these two items before we worked on developing the actual game. Once this was finished we would be able to create the game and run it almost immediately.  
 
