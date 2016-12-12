@@ -29,7 +29,7 @@
   
 **VGA Control**  
   
-https://s.blogcdn.com/www.engadget.com/media/2006/11/vga_pinout.jpg  
+![](https://s.blogcdn.com/www.engadget.com/media/2006/11/vga_pinout.jpg  )
   
   
 **Conclusion**  
