@@ -12,7 +12,7 @@
 
 **Implementing**  
        We chose to use the keyboard to control the player's movements. We decided to have each player have 4 control buttons that would each move the player slightly in that direction.  For the left player those keys on the keyboard are W,A,S,D. And for the right player those keys are I,J,K,L.  We also realized that other control inputs would be helpful so we made B the key that begins and pauses the game, as well as M being the key that restarts the game.
-* To see a YouTube video of us testing all of the controls and aspects of the game click [here]().
+* To see a YouTube video of us testing all of the controls and aspects of the game click [here](https://www.youtube.com/watch?v=aBIsmdzcxzM).
 
 **Known Issues**  
         The games as it is now does not have a final score that the players are trying to achieve.  We do not think this is a large issue because the players can agree on a score to achieve before the game begins. The keys used to input the movement commands cannot be held down by both players at the same time. If one player is inputting but the other is not then holding down a movement key will continuously move the player in that direction, but when a second input key is pressed by either player the original movement will stop. For the purpose of determining out of bounds the game will only reset and change possession when the circular symbol indicating the ball moves onto the white boundary lines. If the player with the ball moves out of bounds but the ball does not the possession will continue.  
@@ -26,6 +26,11 @@
   
 **Control Module**  
          In our control module we use a case statement to check the inputs from the ps2 module.  We then use if statements to check for players scoring, tackling, or running out of bounds.  When any of these happen we have to reset the x and y for both players (rX1,rY1, and rX2, rY2.)  In the case of scoring we also have to change the score of the scoring player. In all of these cases we also have to change the possession of the ball (rControl1.)  
+  
+**VGA Control**  
+  
+https://s.blogcdn.com/www.engadget.com/media/2006/11/vga_pinout.jpg  
+  
   
 **Conclusion**  
         If we were to continue developing this game I would say that the first two improvements that I would look to make would be to enable the input keys to held down by both players, and to begin to improve the graphical output.  I think that this would improve the enjoyment of the game considerably.  Once these issues were completed we could start making little improvements such as out of bounds registering on the player and not the ball(as it is in real football.)   
