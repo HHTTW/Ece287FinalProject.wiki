@@ -30,7 +30,7 @@
 **VGA Control**  
   
 ![](https://s.blogcdn.com/www.engadget.com/media/2006/11/vga_pinout.jpg  )  
-        The Vga monitor is controlled using color values from the rgb pins as well as a vertical and a horizontal sync.  
+        The Vga monitor is controlled using color values from the rgb pins as well as a vertical and a horizontal sync. The hSync and the vSync are used to determine the resolution of the output screen.  The hSync signal tells the monitor when to begin a new horizontal line.  The vSync does the same thing but in a vertical line.  The R, G, and B signals are what actually determines the colors for each pixel.  Once the hSync and vSync are established and the monitor knows when to begin the next lines (horizontally and vertically,) the main thing left to do by the module is to assign R, G, and B signals so that the monitor knows what colors to set the pixels to.  In our module we needed to have the monitor display a playing field for the users to have some idea of the "football field." This is accomplished in lines 164-177. This section is just assigning the rgb signals to display the field and the black screen around the field.  The next thing that needs to be accomplished is the displaying of the "football players."  We accomplish this in lines 130-155 of the module.  Here we establish not only the players position on the screen but also the changing of the score that is displayed for each player above the field.  In lines 156-163 we address the displaying of the "football" that is used to show which player currently has possession.      
   
   
 **Conclusion**  
